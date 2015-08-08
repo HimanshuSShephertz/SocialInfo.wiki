@@ -10,7 +10,7 @@
 
 * Put your APIKey, SecretKey, DataBase name, COLLECTION_NAME **(if you don't want to put UserProfile)**, AdminKey **(if your app is ACL enable)**, Sender Email id and Mail Subject **(Required to send email to user who is going to register after the success of information fetched from Social network)**
 
-* After following all the above steps, create jar of your code using Ant Command and deploy your custom code using AppHQ Management Console. How to deploy through AppHQ, see [here](http://api.shephertz.com/tutorial/Server-Side-Custom-Code/?index=customcode-wrd) **(You can also deploy using command line or using App42 API as described [here](https://github.com/HimanshuSShephertz/SocialInfo/wiki/Basic-information-to-write-and-run-your-own-custom-code))**
+* After following all the above steps, create jar of your code using Ant Command and deploy your custom code using AppHQ Management Console. How to deploy through AppHQ, see [here](http://api.shephertz.com/tutorial/Server-Side-Custom-Code/?index=customcode-wrd)
 
 * Once you done with the deployment, you just need to run custom code service method from App42 Client SDK. In this example, I will share a Java code snippet to run this, same you can run with other client as well:
 
