@@ -7,10 +7,14 @@ Button: In case of buttons need to added in push notification, you can follow be
 
 > Ex: For button 1: 
 
-> b1Title - Register
-> b1URL - https://apphq.shephertz.com/register 
+```
+b1Title - Register
+b1URL - https://apphq.shephertz.com/register
+```
 
 > Ex: For button 2: 
 
-> b2Title - Login
-> b2URL - https://apphq.shephertz.com/register/app42Login
+```
+b2Title - Login
+b2URL - https://apphq.shephertz.com/register/app42Login
+```
